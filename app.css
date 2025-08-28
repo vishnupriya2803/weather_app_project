@@ -1,0 +1,45 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1597200381847-30ec200eeb9a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c2t5fGVufDB8fDB8fHww");
+    background-size: cover;
+    color: white;
+    justify-content: center;
+}
+.clear {
+    background-image: url('https://media.istockphoto.com/id/947314334/photo/blue-sky-with-bright-sun.webp?a=1&b=1&s=612x612&w=0&k=20&c=KRQm8FErHE12XluHosR1swSEjmkE53UBTgL_JlT5YcU=');
+}
+.clouds {
+    background-image: url('https://media.istockphoto.com/id/472784066/photo/monsoon-over-kolkata.webp?a=1&b=1&s=612x612&w=0&k=20&c=tBFS70k3IOnu9KTQpTvaX4YcYlAopW1McMzTh1IbQ-c=');
+}
+.rain {
+    background-image: url('https://media.istockphoto.com/id/1476190237/photo/summer-rain-raindrops-bad-weather-depression.webp?a=1&b=1&s=612x612&w=0&k=20&c=AqmeafeXtSEbnuq1mxdDr9nSrXunta3huhlXpLRMnes=');
+}
+.snow {
+    background-image: url('https://media.istockphoto.com/id/2160467272/photo/beautiful-frost-pattern-on-a-window-glass.webp?a=1&b=1&s=612x612&w=0&k=20&c=utleg-lw_7-CQT4MkKcjbLC4XPTMe8fJz-3ICasli1s=');
+}
+.thunderstorm {
+    background-image: url('https://images.unsplash.com/photo-1431440869543-efaf3388c585?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHN0b3JtfGVufDB8fDB8fHww');
+}
+.default-bg {
+    background-image: url("https://images.unsplash.com/photo-1597200381847-30ec200eeb9a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8c2t5fGVufDB8fDB8fHww");
+}
+h1 {
+    font-family: 'Georgia';
+}
+input {
+    align-content: center;
+}
+p {
+    align-items: center;
+}
+.gap {
+    margin: 150px 300px 100px 300px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px;
+    /* box-shadow: 5px 5px 5px 5px lightblue; */
+}
+.box {
+    margin-left: 180px;
+    align-items: center;
+    color:black;
+}
